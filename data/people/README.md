@@ -1,0 +1,1 @@
+Li, Xia, Xu, Liang & Hinkelmann. [Agent-based Vulnerability Model for Pedestrians Exposed to Urban Floodwaters](https://api.repository.cam.ac.uk/server/api/core/bitstreams/bc3233d2-8f0c-433d-a9e5-7d558407b2a3/content#page=17). 表 1，七档水深的平均步行速度。只摘录深度和均值。按水深顺序交替划分四个拟合点和三个检查点，不代表独立场地、独立受试人或城市疏散验证。行走速度与道路准入分开处理，不用于推断人员可安全涉水的界限。

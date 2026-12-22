@@ -1,0 +1,6 @@
+# Preserve exact bytes of pinned input files on every platform.
+* -text
+*.mat binary
+*.mlapp binary
+*.pdf binary
+*.png binary

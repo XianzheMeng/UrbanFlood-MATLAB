@@ -1,0 +1,1 @@
+Pregnolato, Ford, Wilkinson & Dawson (2017). [Table 2, rows 3 and 5 and §3.2](https://research-information.bris.ac.uk/ws/files/191868409/Full_text_PDF_final_published_version_.pdf), [DOI](https://doi.org/10.1016/j.trd.2017.06.020). 水深和车速由作者根据英国现场视频估计。两点参与原文拟合，用于复算和检查量纲，不能算独立验证。未把安全建议或理论点混作观测。

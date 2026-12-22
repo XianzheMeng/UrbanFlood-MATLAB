@@ -1,0 +1,3 @@
+point,site,year,depth_mm,observed_kmh,estimate_kmh,error_kmh
+3,Bromsgrove,2014,87,40,45.6546,5.6546
+5,Perth,2012,125,26,31.8948,5.8948

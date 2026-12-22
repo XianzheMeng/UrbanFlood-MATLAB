@@ -1,0 +1,17 @@
+{
+ "version":"0.3.0","cityRun":"C01_20261217_170419_265",
+ "clock":{"anchor_s":60,"sample_s":15,"duration_s":7200,"audit_s":[1,7,37,113,601]},
+ "spatial":{"background":1,"jitter_m":24,
+   "columns":"x0_m y0_m x1_m y1_m sigmaX_m sigmaY_m amplitude",
+   "clouds":[[160,680,840,300,200,170,1.6],[380,240,780,720,165,180,0.65]],
+   "snapshots_min":[0,6,24,48]},
+ "scenarios":[
+   {"id":"S01","description":"低强度恒定雨","seed":24101,"kind":"constant","spatial":false,"profile":[[0,60,8,8]],"peak_mmph":8,"total_mm":8},
+   {"id":"S02","description":"单峰短时雨","seed":24102,"kind":"single","spatial":false,"profile":[[0,24,0,60],[24,60,60,0]],"peak_mmph":60,"total_mm":30},
+   {"id":"S03","description":"等量双峰雨","seed":24103,"kind":"double","spatial":false,"profile":[[0,10,0,60],[10,24,60,0],[24,40,0,60],[40,60,60,0]],"peak_mmph":60,"total_mm":30},
+   {"id":"S04","description":"移动双雨团","seed":24104,"kind":"single","spatial":true,"profile":[[0,24,0,60],[24,60,60,0]],"peak_mmph":60,"total_mm":30},
+   {"id":"S05","description":"分段长历时雨","seed":24105,"kind":"step","spatial":false,"profile":[[0,20,12,12],[20,50,42,42],[50,80,72,72],[80,100,36,36],[100,120,15,15]],"peak_mmph":72,"total_mm":78}
+ ],
+ "compare":{"startUTC":"2024-09-25 00:00","hours":72,"stations":[53877,53878],"tolerance_mm":0.05},
+ "precision":{"depth_mm":1e-9,"intensity_mmph":1e-9,"volume_m3":1e-6}
+}

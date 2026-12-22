@@ -1,0 +1,13 @@
+{
+  "run": "E08_20261218_112548_507",
+  "release": "0.9.0",
+  "matlab": "24.1.0.2537033 (R2024a)",
+  "seed": 24107,
+  "parent": "A07_20261218_103155_998",
+  "tests": 120,
+  "configHash": "1783f6d429046dda4b9600234cbedb60d2ff1849d73b41a82b8d0bea5ecc8bac",
+  "routeHash": "ab174480fbe658b3981cdd472e2ddadf78e3a43ade61f2c079c28c59ee932160",
+  "compareHash": "3dac2de7ab17436c1251cb1da447646dc7bcdbcdde347f4dfb327e8c5ff95d0e",
+  "timestamp": "2026-12-18 11:27:12",
+  "seconds": 85.1268802
+}

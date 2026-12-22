@@ -1,0 +1,16 @@
+{
+  "run": "W04_20261217_203354_722",
+  "version": "24.1.0.2537033 (R2024a)",
+  "release": "0.5.0",
+  "parent": "H03_20261217_195727_903",
+  "seed": 24104,
+  "path": "reports/phase4/W04_20261217_203354_722",
+  "timestamp": "2026-12-17 20:38:07",
+  "configHash": "b859ec9dd87480658f302e286fee59ad80702ea14464922f397ae45167c28d28",
+  "surfaceHash": "fd0e0e4d78e8e7776b563937c26404d989f85a678da9f467513b134d0ce8115b",
+  "dataHash": "ca10be68f23009ac43ae90afe5d06a8ce80cf7e41327d321be9334a93bc28a37",
+  "benchHash": "7281a42f2073aab5fdcb2cb30b671dd2b0ffd50040907cb4e929402f62050bb4",
+  "summaryHash": "bf70ed76626f270cc3fcd413bfeee72cd66a951c3ab97501c2be4a3859ffdf63",
+  "tests": 72,
+  "compute_s": 253.5868678
+}

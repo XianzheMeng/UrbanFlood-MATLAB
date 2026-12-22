@@ -1,0 +1,31 @@
+# MATLAB and editor files
+*.asv
+*.m~
+*.mex*
+*.autosave
+*.prj
+*.log
+*.tmp
+*.docx
+*.doc
+~$*
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+.vscode/
+.idea/
+# New local runs
+/logs/*
+!/logs/.gitkeep
+/reports/phase0/*
+!/reports/phase0/.gitkeep
+/reports/figures/
+/experiments/results/
+/paper/figures/
+/supplement/figures/
+/supplement/runs/
+/论文正文/插图/
+*.jsonl

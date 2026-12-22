@@ -1,0 +1,5 @@
+code,class,area_m2,percent,Manning_n,infiltration_mmph
+1,grass,334900,33.49,0.15,18
+2,soil,312000,31.2,0.05,7
+3,asphalt,195600,19.56,0.011,0
+4,roof,157500,15.75,0.012,0

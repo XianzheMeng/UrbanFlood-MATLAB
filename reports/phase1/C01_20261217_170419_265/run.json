@@ -1,0 +1,12 @@
+{
+  "run": "C01_20261217_170419_265",
+  "version": "24.1.0.2537033 (R2024a)",
+  "seed": 2.0261217E+7,
+  "configHash": "afe0ad8b0c14a9705201834f4650242aa0922da362a7e7a14adc5aab1f353c6d",
+  "dataHash": "cbaaf7c2ba49096537f6c0ff05adae204857d27bca889b1445346742e45ea93b",
+  "path": "reports/phase1/C01_20261217_170419_265",
+  "generated": "2026-12-17T17:04:25+08:00",
+  "nTests": 18,
+  "compute_s": 6.6002795,
+  "total_s": 21.5153217
+}

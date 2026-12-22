@@ -1,0 +1,33 @@
+function g=drainGraph(city,d,c)
+%DRAINGRAPH Validate the C01 tree and assemble signed storage incidence.
+N=city.drains; E=city.pipes; t=city.terrain;
+assert(height(E)==26 && height(N)==27 && isequal(N.ID,(1:27)') && ...
+    isequal(E.ID,(1:26)') && isequal(E.from,E.ID) && all(ismember(E.to,1:27)) && ...
+    isequal(find(E.pumped),26) && E.to(26)==27 && all(E.to(1:25)<=26) && ...
+    isequal(find(N.isInlet),(1:25)'),'Drain:Schema','Expected the C01 network.');
+G=digraph(E.from,E.to);
+assert(isdag(G) && all(isfinite(distances(G,1:26,27))) && nnz(E.to==26)==1,...
+    'Drain:Path','Cycle, disconnected node or ambiguous tank feeder.');
+g.cfg=d; g.N=N; g.E=E; g.A=t.dx*t.dy; g.gravity=c.gravity_mps2;
+g.i=E.from(1:25); g.j=E.to(1:25); g.z=N.invert_m(1:26);
+g.cell=N.cellID(1:26); g.cap=N.capacity_m3(1:26);
+assert(all(ismember(g.cell,1:numel(t.Z))) && numel(unique(g.cell))==26 && ...
+    ~any(t.buildingMask(g.cell)) && all(t.roadMask(g.cell(1:25))),'Drain:Cells','Invalid ground connector.');
+g.rim=t.Z(g.cell); g.depth=g.rim-g.z; g.area=g.cap./g.depth;
+g.pump=N.pumpMax_m3ps(26);
+g.sigma=g.z(g.i)-g.z(g.j); g.diam=E.diameter_m(1:25);
+g.Q=E.nominal_m3ps(1:25);
+nominal=(pi*g.diam.^2/4).*(g.diam/4).^(2/3).*sqrt(g.sigma./E.length_m(1:25))./E.roughness(1:25);
+assert(all(g.sigma>0) && all(E.length_m>0 & E.roughness>0 & E.diameter_m>0) && ...
+    all(abs(E.grade(1:25).*E.length_m(1:25)-g.sigma)<1e-10) && ...
+    max(abs(nominal-g.Q))<1e-10 && all(g.depth>0 & g.cap>0) && ...
+    g.pump>=0 && isfinite(g.pump) && E.nominal_m3ps(26)==g.pump,'Drain:Geometry','Invalid geometry.');
+assert(d.offFraction>=0 && d.onFraction>d.offFraction && d.onFraction<1 && ...
+    d.headLimit>0 && d.headLimit<1 && d.stockLimit>0 && d.stockLimit<1 && ...
+    all([d.weir d.orifice d.perimeter_m d.clearArea_m2]>0),'Drain:Settings','Invalid settings.');
+g.open=[ones(25,1);0]; g.active=true(25,1);
+g.on=d.onFraction*g.cap(26); g.off=d.offFraction*g.cap(26);
+g.B=sparse([g.i;g.j],repmat((1:25)',2,1),[-ones(25,1);ones(25,1)],26,25);
+g.touch=abs(g.B); g.from=max(-g.B,0); g.to=max(g.B,0);
+g.overflow_m3ps=inf(26,1); % Algebraic overflow, no pressurized storage.
+end

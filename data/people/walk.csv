@@ -1,0 +1,8 @@
+depth_m,mean_mps,subset
+0.1,1.03,fit
+0.2,0.89,check
+0.3,0.82,fit
+0.4,0.78,check
+0.5,0.74,fit
+0.6,0.71,check
+0.7,0.69,fit

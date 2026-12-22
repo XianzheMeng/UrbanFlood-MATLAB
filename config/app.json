@@ -1,0 +1,7 @@
+{
+ "release":"0.13.0","scenario":"S04","pumpPercent":100,"roadPercent":100,
+ "inletOff":0,"seed":24107,"period_s":0.5,
+ "tiny":"T11_20261218_161450_840","mpc":"M09_20261218_143221_262",
+ "statisticsHash":"59e360e2ba0049d967d96af00b70d0c0b87a126b28412c974f86b2878b005fa8",
+ "curveHash":"4f9010461895679f793dae424321ac60bdd8a619f7266b01754ea67c6f06f027"
+}

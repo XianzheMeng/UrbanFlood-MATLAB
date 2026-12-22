@@ -1,0 +1,15 @@
+{
+  "run": "R06_20261218_093051_155",
+  "version": "24.1.0.2537033 (R2024a)",
+  "release": "0.7.1",
+  "parent": "D05_20261218_082356_702",
+  "path": "reports/phase6/R06_20261218_093051_155",
+  "seed": 24104,
+  "tests": 92,
+  "compute_s": 33.8916753,
+  "timestamp": "2026-12-18 09:31:24",
+  "parentHash": "064ca2976abc76691419046c87f0a29e23479d307772e54574c3bec1e70eba60",
+  "configHash": "c6555b4b7a09d000e00ec83f6e9d98a4dab5d669fb9c478d70ebf2d08342359e",
+  "dataHash": "8feaba4e003a7f36646dc4b4b2ff5aae513c484676d9583634d0171961897f34",
+  "videoHash": "d4fb40ea28a2b66172ff6b3decb349f0be028dc75906d3586dded323e022ecb1"
+}

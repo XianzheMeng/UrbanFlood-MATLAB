@@ -1,0 +1,2 @@
+figure_id,title,source_run_id,data_file,image_file,generation_time,notes,config_hash,plot_function,caption,implementation,acceptance,status
+14b,短时峰值与小时平均的差异,R02_20261217_174414_155,reports/phase2/R02_20261217_174414_155/rain.mat,F14b.png,2026-12-17 17:44:44,NOAA USCRN | F14b.pdf | pairs.csv,2237663aa46691820e561aca4c721d592414d8f9879c22afc324a9350cce0889,drawRain,五分钟量乘 12 换算为等效时雨强，两个时标按 UTC 对齐。,小时均值与小时内五分钟峰值,小时末对齐，每小时 12 个完整时段,GENERATED

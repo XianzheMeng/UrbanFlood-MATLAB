@@ -1,0 +1,11 @@
+{
+ "version":"0.7.1", "parent":"D05_20261218_082356_702","seed":24104,
+ "baseHash":"064ca2976abc76691419046c87f0a29e23479d307772e54574c3bec1e70eba60",
+ "depth_m":[0.03,0.10,0.25],"speed_mps":[0.50,1.00],
+ "releaseDepth_m":[0.02,0.08,0.20],"releaseSpeed_mps":[0.35,0.35,0.80],
+ "minHold_s":120, "holdOnRise":false, "states":["OPEN","SLOW","RESTRICTED","CLOSED"],
+ "percentile":0.90,"frame_s":60, "walkFactor":[1,0.6,0.2,0],"widthFactor":[1,0.8,0.4,0],
+ "vehicleFree_kmh":[30,50],"vehicleCutoff_mm":300,"poly":[0.0009,-0.5529,86.9448],
+ "probeFraction":0.25,"probeBegin_min":20,"probeEnd_min":55
+}
+

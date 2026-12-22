@@ -1,0 +1,16 @@
+{
+  "run": "H03_20261217_195727_903",
+  "version": "24.1.0.2537033 (R2024a)",
+  "release": "0.4.1",
+  "parent": "R02_20261217_174414_155",
+  "path": "reports/phase3/H03_20261217_195727_903",
+  "timestamp": "2026-12-17T20:01:50+08:00",
+  "configHash": "fd0e0e4d78e8e7776b563937c26404d989f85a678da9f467513b134d0ce8115b",
+  "cityHash": "cbaaf7c2ba49096537f6c0ff05adae204857d27bca889b1445346742e45ea93b",
+  "rainHash": "c61f4b29581b10bf753b10a6d88650ea86d019231dbbefa727f32569a1cad1c9",
+  "flumeHash": "de6b46bb82e028e5fbf6658064357c63440482c608ba6f25986ef39a72391a66",
+  "passed": 54,
+  "compute_s": 263.2282394,
+  "dataHash": "d218fd9f582a2508f92ef158d1a52ac7d281d7a542a4b1137eca6c98dd767ef7",
+  "total_s": 263.5571449
+}

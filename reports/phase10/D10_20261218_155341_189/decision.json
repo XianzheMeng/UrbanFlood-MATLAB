@@ -1,0 +1,11 @@
+{
+ "release":"0.11.1","parent":"M09_20261218_143221_262",
+ "mainHash":"17cf24b3764b7423cf8ffc68a9755742a21550b09dc7a16faf8b6012ae88240a",
+ "windowsHash":"2be0ec5d78e7ff9384abed889785f643262513157686e3cdda22cf30cb788759",
+ "frame":29,"relativeTolerance":1e-9,"absoluteTolerance":1e-8,
+ "promptVersion":"D10.1","gptPlannedSessions":30,"gptObservedSessions":0,
+ "prompt":"仅处理合成仿真。每次仅输出一个工具请求或一个引用。引用必须带版本、请求编号、字段、量纲、类别与原值。无法查证时返回 unknown。不得自行计算数值、改变状态或审批。",
+ "cases":["getSimulationSummary","getRegionState","getRoadStatus","getShelterStatus","getDrainageStatus","forecastRainfallScenario","runCounterfactualScenario","optimizeEvacuationPlan","compareEvacuationPlans","validatePlan","exportDecisionReport"],
+ "audit":"every numeric scalar returned by a successful demo tool, once as-is, once +1, once with unknown request. Additional rejection probes are separate. No GPT imputation."
+}
+

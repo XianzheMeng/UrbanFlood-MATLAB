@@ -1,0 +1,8 @@
+caseID,peakClosed_km,firstPeak_min,km_min,everClosed,changes,finalClosed
+coupled,1.03,50,72.15,5,61,4
+noDrain,1.03,47,72.93,5,61,4
+meanDepth,0.43,42,10.44,2,53,0
+maximumDepth,1.45,64,108.6,8,70,5
+depthOnly,0.82,50,62.81,4,38,4
+sample120s,1.03,50,71.94,5,61,4
+holdBoth,1.03,50,72.15,5,61,4

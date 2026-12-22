@@ -1,0 +1,7 @@
+{
+ "version":"0.6.0","parent":"W04_20261217_203354_722","city":"C01_20261217_170419_265",
+ "perimeter_m":2,"clearArea_m2":0.30,"weir":0.37,"orifice":0.67,
+ "onFraction":0.10,"offFraction":0.03,"headLimit":0.8,"stockLimit":0.95,
+ "disabled":[7,11,12,13,14],"reducedPump":0.25,"smallPool":0.25,
+ "benchDiameter_m":0.240,"fitRows":10,"seed":24104
+}

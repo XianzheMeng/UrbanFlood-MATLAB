@@ -1,0 +1,11 @@
+{
+ "version":"0.8.0","parent":"R06_20261218_093051_155",
+ "parentHash":"8feaba4e003a7f36646dc4b4b2ff5aae513c484676d9583634d0171961897f34",
+ "seed":24107,"alarm_s":600,"step_s":10,"otherSteps_s":[5,20],
+ "delayMedian_s":600,"delayLogSigma":0.60,"priorityShare":0.20,
+ "delayFactor":[1,1.35],"speedFactor":[1,0.72],"speedNoise":0.10,
+ "riskFactor":[1,1.4],"reference_mps":1.25,"depthScale_m":0.25,
+ "speedScale_mps":1,"riskWeight":1,"benchmarkTol_mps":0.05,
+ "rescueID":[],"rescueTime_s":-1,
+ "states":["AT_ORIGIN","PREPARING","EVACUATING","WAITING","ARRIVED","TRAPPED","RESCUED","UNRESOLVED"]
+}

@@ -1,0 +1,4 @@
+target_mmph,slope,eff_mmph,obs_gps,obs_t10_s,obs_firstMax_s
+25,0.02,22,2.8,55,115
+25,0.05,23.5,3.0,45,85
+50,0.02,45.5,5.8,30,75

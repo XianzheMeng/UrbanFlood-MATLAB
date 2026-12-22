@@ -1,0 +1,7 @@
+stage,temperature,n,format,validID,exactPrefix,distinct
+initial,0.4,16,0,0,0,16
+initial,0.9,16,0,0,0,16
+initial,1.3,16,0,0,0,16
+trained,0.4,16,16,16,3,16
+trained,0.9,16,16,16,3,16
+trained,1.3,16,15,13,0,16

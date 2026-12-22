@@ -1,0 +1,14 @@
+{
+ "id":"C01","version":"0.2.0","seed":20261217,
+ "extent_m":[1000,1000],"step_m":[10,10],"datum_m":12,"grade":[0.0005,0.002],
+ "lobes":[[0.16,0.79,0.12,0.13,1.65],[0.86,0.60,0.105,0.14,1.4],[0.25,0.32,0.085,0.09,-1.35],[0.64,0.68,0.10,0.085,-1.50],[0.76,0.21,0.085,0.08,-1.15]],
+ "channel":[0.48,0.052,0.033,0.48],
+ "roadX":[0.09,0.27,0.48,0.69,0.91],"roadY":[0.08,0.29,0.51,0.72,0.91],
+ "width_m":[20,40],"speed_mps":1.25,"capacity_per_min":[90,180],
+ "roughness":[0.15,0.05,0.011,0.012],"infiltration_mmph":[18,7,0,0],
+ "module_m":10,"buildingModules":[4,5,6],"maxFloors":[7,5,4],"areaPerPerson_m2":[38,28,50],
+ "occupancy":[0.55,0.85],"shelterNodes":[1,5,21,25],"capacityShares":[0.17,0.25,0.29,0.29],"reserveFactor":1.08,
+ "pipeGrade":0.001,"cover_m":1.8,"pipeDiameter_m":[0.6,1.0],"pipeN":0.013,
+ "poolY":0.035,"pool_m3":2200,"well_m3":22,"pump_m3ps":1.6,
+ "terrainFile":"","verticalRange_m":[-500,9000]
+}

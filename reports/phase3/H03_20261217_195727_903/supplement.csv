@@ -1,0 +1,3 @@
+figure_id,title,source_run_id,data_file,image_file,generation_time,notes,config_hash,plot_function,caption,implementation,acceptance,status
+B1,水槽实测与阻力模型比较,H03_20261217_195727_903,reports/phase3/H03_20261217_195727_903/surface.mat,FB1.png,2026-12-17 20:04:20,实验观测与模型   /   水槽对照 | FB1.pdf,fd0e0e4d78e8e7776b563937c26404d989f85a678da9f467513b134d0ce8115b,drawSurface,实测来自 Kirstetter 等表 II，采用名义雨强。,水槽实测与阻力模型比较,实测来自 Kirstetter 等表 II，采用名义雨强。,GENERATED
+B2,单向坡流与回流修正,H03_20261217_195727_903,reports/phase3/H03_20261217_195727_903/surface.mat | downhill.mat,FB2.png,2026-12-17 20:04:23,S04   /   合成示例数据   /   种子 24104 | FB2.pdf,fd0e0e4d78e8e7776b563937c26404d989f85a678da9f467513b134d0ce8115b,drawSurface,两次运行仅改变回流规则，统一色标。,单向坡流与回流修正,两次运行仅改变回流规则，统一色标。,GENERATED

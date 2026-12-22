@@ -1,0 +1,14 @@
+{
+ "version":"0.4.1","routing":"reversible","rainRun":"R02_20261217_174414_155",
+ "scenarioIDs":["S02","S03","S04"],"focus":"S04",
+ "end_s":7200,"dt_s":1,"sensitivity_s":[2,1,0.5],"frame_s":60,
+ "snapshot_min":[0,24,60,120],"vector_min":36,
+ "threshold_m":0.05,"wet_m":0.0001,
+ "initial_mmph":[45,21,0,0],"decay_hr":3,
+ "gravity_mps2":9.81,"nu_m2ps":0.000001,"closure":"composite",
+ "gate_mps":1.25,"cflLimit":0.85,"minStep_s":0.00001,
+ "boundary":"free","outletSlope":0.002,"stage_m":12,
+ "absTol_m3":0.000001,"relTol":1e-9,"scaleFloor_m3":1,
+ "maxSpeed_mps":8,
+ "flume":{"length_m":4.04,"width_m":0.115,"roughness":0.025,"nx":80,"dt_s":0.01,"duration_s":180,"water_kgm3":1000}
+}

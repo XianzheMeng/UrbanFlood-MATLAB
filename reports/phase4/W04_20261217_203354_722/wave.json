@@ -1,0 +1,7 @@
+{
+  "version":"0.5.0","parent":"H03_20261217_195727_903","seed":24104,
+  "slopeFloor":0.00001,"explicitEdge":0.18,"solveTol_m":1e-10,
+  "steps_s":[2,4,1],"gridCounts":[20,40,80,160],"gridStep_s":0.5,
+  "gridEnd_s":600,"gridStart_s":600,"radius_m":1,"domain_m":4,
+  "flumeCells":[40,80],"flumeDt_s":0.125,"floorChecks":[0.0001,0.000001]
+}

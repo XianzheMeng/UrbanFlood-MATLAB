@@ -1,0 +1,18 @@
+{
+  "project": "UrbanFloodDigitalTwin",
+  "schemaVersion": "0.1.0",
+  "phase": 0,
+  "masterSeed": 20261217,
+  "generator": "mt19937ar",
+  "units": {
+    "length": "m",
+    "time": "s",
+    "rainIntensity": "mm/h",
+    "volume": "m^3",
+    "discharge": "m^3/s",
+    "speed": "m/s",
+    "population": "person"
+  },
+  "externalGPT": false,
+  "simulationEnabled": false
+}

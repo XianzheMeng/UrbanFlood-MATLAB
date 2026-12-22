@@ -1,0 +1,7 @@
+{
+ "version":"0.9.0","parent":"A07_20261218_103155_998","pairs":"M07_20261218_104040_596",
+ "hash":"c726b6f4228b05fb791aadd4b0db7edfc6f82c061a5e988e452cf761175a238f",
+ "trendFrames":5,"guard_s":60,"queueWeight":1,"riskWeight":1,
+ "forecast_s":1200,"seed":24107,"testCaseID":5017,"pairSeeds":[24108,24137],
+ "shelterStress":3,"shortageFactor":0.75
+}
