@@ -3,4 +3,5 @@
 *.mat binary
 *.mlapp binary
 *.pdf binary
+*.docx binary
 *.png binary
